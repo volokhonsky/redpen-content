@@ -4,7 +4,7 @@ id: ann-page203-1
 target: [650,750]
 ~~~
 Основным событием, которое определяло отношение стран Запада к советским "мирным инициативам" была война в Афганистане, куда СССР ввёл свои войска. На плакате советский танкист поясняет: "Нам нужна ваша страна как буфер против империалистов". 
-![afghanistan cartoon](images/202-afghanistan.jpeg)
+![afghanistan cartoon](../../images/202-afghanistan.jpeg)
 Bill Mauldin, Chicago Sunday Times, 1983
 
 
